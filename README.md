@@ -16,29 +16,27 @@ This repository provides an in-depth exploration of various topic modeling techn
 
 - **Make**: Before setting up the environment, ensure that `Make` is installed on your system.
   For **Windows users**, please refer to [this guide](https://gnuwin32.sourceforge.net/packages/make.htm) to install `Make`.
-
 - **Python 3** with `pip`, on your `PATH`.
-
 - **R with `Rscript`**, only if you plan to run `notebook/Structural_Topic_Model.ipynb` or `notebook/Topic_over_Time.ipynb` (the notebooks implemented in R, via the `stm` and `topicsovertime` packages). If you don't need them, skip `make install-r` below.
-
 - **Mecab (Korean morphological analyzer)**, only if you plan to run `notebook/BERTopic.ipynb`. The `mecab-python3` package installed by `requirements.txt` is a Python binding; it still requires the Mecab binary and a Korean dictionary to be installed at the OS level (via `konlpy`'s [Mecab installation guide](https://konlpy.org/en/latest/install/)). This step is notoriously more involved on Windows than on Linux/macOS.
 
 ### Installation
 
 1. Clone this repository:
+
    ```bash
    git clone https://github.com/sorrychoe/topic-modeling-theory.git
    cd topic-modeling-theory
    ```
-
 2. Initialize the setup:
+
    ```bash
    make init
    ```
-
 3. Install dependencies:
+
    ```bash
-   make install          # everything, including the R setup for Structural_Topic_Model.ipynb & Topic_over_Time.ipynb
+   make install          # everything, including the R setup for Structural_Topic_Model.ipynb & Topics_over_Time.ipynb
    # or, if you don't have R and only want the Python notebooks:
    make install-python
    ```
@@ -55,18 +53,18 @@ Each model is implemented in a separate Jupyter Notebook, providing explanations
    - Theory & Python Sample Code of Latent Dirichlet Allocation.
 2. **notebook/Dynamic_Topic_Model.ipynb**:
    - Theory & Python Sample Code of Dynamic Topic Model.
-3. **notebook/Topic_over_Time.ipynb**:
+3. **notebook/Topics_over_Time.ipynb**:
    - Theory & R Sample Code of Topics Over Time.
 4. **notebook/Correlated_Topic_Model.ipynb**:
    - Theory & Python Sample Code of Correlated Topic Model.
 5. **notebook/Structural_Topic_Model.ipynb**:
-    - Theory & R Sample Code of Structural Topic Model.
+   - Theory & R Sample Code of Structural Topic Model.
 6. **notebook/Biterm_Topic_Model.ipynb**:
-    - Theory & Python Sample Code of Biterm Topic Model.
+   - Theory & Python Sample Code of Biterm Topic Model.
 7. **notebook/BERTopic.ipynb**:
    - Theory & Python Sample Code of BERTopic.
 
-Each notebook's code cells are also mirrored as a plain script under `notebook/src/` (e.g. `notebook/src/BERTopic.py`, or `notebook/src/Topic_over_Time.R` for the R notebooks) for readers who want to run or diff the pipeline outside Jupyter. Run them from inside `notebook/src/` (e.g. `cd notebook/src && python3 BERTopic.py` or `Rscript Topic_over_Time.R`), since data and output paths are relative to that folder.
+Each notebook's code cells are also mirrored as a plain script under `notebook/src/` (e.g. `notebook/src/BERTopic.py`, or `notebook/src/Topic_over_Time.R` for the R notebooks) for readers who want to run or diff the pipeline outside Jupyter. Run them from inside `notebook/src/` (e.g. `cd notebook/src && python3 BERTopic.py` or `Rscript Topics_over_Time.R`), since data and output paths are relative to that folder.
 
 ## Authors
 
